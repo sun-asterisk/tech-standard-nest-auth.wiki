@@ -1,4 +1,4 @@
-# Quick Introduction
+# Introduction
 This library is a simple authentication module for NestJS. It provides a set of authentication strategies and routes to use in your application.
 
 ## Features
