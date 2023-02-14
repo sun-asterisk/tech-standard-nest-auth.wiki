@@ -25,6 +25,6 @@ The register route will automatically hash the password using `argon2` and save 
 By default, the register service will accept any fields in the request body, and will save them to the database corresponding to the `User` entity.
 You can customize this behavior by providing a custom `UserService` class with custom `register` method.
 
-If you need to send a confirmation email to the user, you can providing a custom method `onBeforeRegisterResponse` in the `UserService` class, this method will be called before the response is sent to the client and it will receive the user object and the confirmation token as parameters.
+If you need to send a confirmation email to the user, you can providing a custom method `onBeforeRegisterResponse` in the `UserService` class, this method will be called before the response is sent to the client and it will receive `request body`, `confirmation token`, `user object` as parameters.
 
 Read more about `UserService` in the `Customization` section.
