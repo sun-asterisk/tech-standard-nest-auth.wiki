@@ -13,7 +13,7 @@ For example:
 }
 ```
 
-The register route will automatically hash the password using `argon2` and save the user to the database. It will return a JSON object that corresponds to the `User` entity, for example:
+The register route will automatically hash the password using `argon2` and save the user to the database. It will return a JSON object that corresponds to the `User` entity (without password field), for example:
 ```json
 {
   "id": 1,
